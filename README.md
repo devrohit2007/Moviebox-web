@@ -28,7 +28,7 @@ Run it on one machine (a PC, a Raspberry Pi, or even an old Android phone with T
 **Windows / macOS / Linux**
 
 ```bash
-git clone https://github.com/devrohit2007/Moviebox-web moviebox-web
+git clone <your-repo-url> moviebox-web
 cd moviebox-web
 python -m venv .venv
 # Windows:  .venv\Scripts\activate        macOS/Linux:  source .venv/bin/activate
@@ -39,7 +39,7 @@ pip install -r requirements.txt
 
 ```bash
 pkg update -y && pkg install python git -y
-git clone https://github.com/devrohit2007/Moviebox-web moviebox-web
+git clone <your-repo-url> moviebox-web
 cd moviebox-web
 pip install -r requirements.txt
 termux-wake-lock        # keeps the server alive while the screen is off

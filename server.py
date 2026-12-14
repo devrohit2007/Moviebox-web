@@ -329,7 +329,7 @@ def _home(tab, page, lite):
         for s in [s for s in sections if s is not feat][:4]:
             for it in s["items"][:12]:
                 if it.get("poster"):
-                    jobs.append((it["poster"], (320, 480)))
+                    jobs.append((it["poster"], (240, 320, 480)))
         _warm_jobs = jobs
     out = {"sections": sections}
     if not lite:  # legacy flat list, kept for older pages
